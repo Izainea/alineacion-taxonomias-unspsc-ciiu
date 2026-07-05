@@ -1,0 +1,50 @@
+{
+  "A_desajuste": {
+    "spearman_ciiu": 0.09575946469040222,
+    "n_ciiu": 502,
+    "spearman_unspsc": 0.3242014718117172,
+    "n_unspsc": 2500
+  },
+  "C_fgw": {
+    "n_ciiu": 502,
+    "n_familias": 420,
+    "curva": [
+      {
+        "alpha": 0.0,
+        "costo_semantico": 0.46805085333448604,
+        "preservacion_estructura": 0.07332624855156815,
+        "acuerdo_vs_alpha0": 1.0
+      },
+      {
+        "alpha": 0.1,
+        "costo_semantico": 0.46836237359105776,
+        "preservacion_estructura": 0.09092654628546297,
+        "acuerdo_vs_alpha0": 0.9462151394422311
+      },
+      {
+        "alpha": 0.25,
+        "costo_semantico": 0.4665364796606453,
+        "preservacion_estructura": 0.11414591512680623,
+        "acuerdo_vs_alpha0": 0.8844621513944223
+      },
+      {
+        "alpha": 0.5,
+        "costo_semantico": 0.47192306803143885,
+        "preservacion_estructura": 0.19696368436161216,
+        "acuerdo_vs_alpha0": 0.6235059760956175
+      },
+      {
+        "alpha": 0.75,
+        "costo_semantico": 0.4889099437632589,
+        "preservacion_estructura": 0.35168950779307007,
+        "acuerdo_vs_alpha0": 0.3745019920318725
+      },
+      {
+        "alpha": 0.9,
+        "costo_semantico": 0.507073135623566,
+        "preservacion_estructura": 0.4339787575047525,
+        "acuerdo_vs_alpha0": 0.2350597609561753
+      }
+    ]
+  }
+}
